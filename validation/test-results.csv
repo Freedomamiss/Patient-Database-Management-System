@@ -1,0 +1,8 @@
+Test,Expected,Observed,Result
+Database initialization,Four synthetic patients,Four patients created,PASS
+Read,Four patients returned,Four patients returned,PASS
+Create,Fifth patient added,Patient ID 5 created,PASS
+Update,Age 36 and exam true,Age 36 and exam true,PASS
+Delete,Patient 5 removed,Four remaining patients,PASS
+Persistence,Records retained between executions,Four records retained,PASS
+Invalid input,Negative age rejected,Exit code 1,PASS
